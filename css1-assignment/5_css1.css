@@ -1,0 +1,61 @@
+body {
+    background-color: #66cccc; /* Option 1: teal-blue */
+}
+
+h1 {
+    font-family: Arial;
+    text-align: center;
+}
+
+h2 {
+    font-family: Arial;
+}
+
+p {
+    font-family: Georgia, serif;
+}
+
+#paragraph2 {
+    border: 4px solid green;
+    padding: 10px;
+    margin: 20px auto;
+    background-color: white;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+.blue {
+    padding: 10px;
+    color: white;
+    background-color: darkblue;
+}
+
+ol {
+    list-style-type: decimal-leading-zero;
+}
+
+a {
+    color: blue;
+}
+
+a[href="http://www.w3schools.com/"] {
+    color: red;
+}
+
+table {
+    max-width: 600px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid black;
+    padding: 5px;
+}
+
+th {
+    background-color: lightgrey;
+}
+
+td {
+    background-color: white;
+}
